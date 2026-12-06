@@ -3,23 +3,22 @@
 **MoodSense** is an AI-powered multilingual web application designed to detect human emotions and screen for potential mental health risks across **English**, **Roman Urdu**, and **Roman Sindhi**.
 
 ## Key Features
-
-- **Multilingual Support:** Accurately processes code-mixed and transliterated text in English, Roman Urdu, and Roman Sindhi.
-- **Language Identification:** Uses **TF-IDF** vectorization to automatically detect the input language.
-- **Emotion & Risk Classification:** Powered by a fine-tuned **XLM-RoBERTa** transformer model trained on a custom dataset (~10,555 entries) across five core emotion classes (`Happy`, `Sad`, `Neutral`, `Angry`, `Fear`) with **81% accuracy**.
-- **Modern Full-Stack Architecture:** Built with a high-performance **FastAPI** backend and a responsive **React + Vite + Tailwind CSS** frontend.
+* **Multilingual Support:** Accurately processes code-mixed and transliterated text in English, Roman Urdu, and Roman Sindhi.
+* **Automated Language Identification:** Uses **TF-IDF** vectorization to detect the input language prior to emotion inference.
+* **Emotion & Risk Classification:** Powered by a fine-tuned **XLM-RoBERTa** transformer model trained on a custom dataset (**10,567** semantic-verified entries) across five core emotion classes (`Happy`, `Sad`, `Neutral`, `Angry`, `Fear`) achieving **81% accuracy**.
+* **Text Normalization:** Includes custom preprocessing and normalization pipelines for Roman Urdu and multilingual text.
+* **Lightweight Full-Stack Architecture:** Built with a fast **Python FastAPI** backend and a responsive **HTML5, CSS3, and Vanilla JavaScript** frontend.
 
 ## Tech Stack
+* **Frontend:** HTML5, CSS3, JavaScript
+* **Backend:** Python, FastAPI, Uvicorn
+* **Machine Learning & NLP:** PyTorch, Hugging Face Transformers (XLM-RoBERTa), Scikit-Learn (TF-IDF)
 
-- **Frontend:** React, Vite, Tailwind CSS, Axios, Lucide-React
-- **Backend:** Python, FastAPI, Uvicorn
-- **Machine Learning & NLP:** PyTorch / Transformers (XLM-RoBERTa), Scikit-Learn (TF-IDF)
+## Public Dataset
+The cleaned, semantic-verified multilingual dataset (**10,567** annotated sentences across English, Roman Urdu, and Roman Sindhi) is publicly available on Hugging Face under the `CC-BY-4.0` license:
+* **Hugging Face Dataset:** [Developer-Zaid/MoodSense-Multilingual-Emotion-Dataset](https://huggingface.co/datasets/Developer-Zaid/MoodSense-Multilingual-Emotion-Dataset)
 
-## Project Structure
+```python
+from datasets import load_dataset
 
-```text
-MoodSense/
-├── backend/      # FastAPI server, NLP inference pipeline, and language detection
-├── frontend/     # React + Vite user interface
-└── README.md
-```
+dataset = load_dataset("Developer-Zaid/MoodSense-Multilingual-Emotion-Dataset")
