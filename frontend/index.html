@@ -1,0 +1,904 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="MoodSense is a multilingual AI research project by Zaid Hussain Dahar, supporting English, Roman Urdu, and Roman Sindhi emotion analysis."
+    />
+
+    <meta name="theme-color" content="#f7f8fc" />
+    <meta name="color-scheme" content="light" />
+
+    <title>MoodSense — Multilingual Emotion Intelligence</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app">
+      <!-- =========================
+           TOP NAVIGATION
+      ========================== -->
+
+      <header class="topbar">
+        <a href="#analysis" class="brand">
+          <div class="brand-mark">
+            <i class="fa-solid fa-brain"></i>
+          </div>
+
+          <div class="brand-text">
+            <h1>Mood<span>Sense</span></h1>
+            <p>Created by Zaid Hussain Dahar · AI &amp; NLP Researcher</p>
+          </div>
+        </a>
+
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="top-navigation" id="topNavigation">
+          <a class="nav-link active" href="#analysis">Home</a>
+
+          <a class="nav-link" href="#about">About</a>
+
+          <a class="nav-link" href="#dataset">Dataset</a>
+
+          <a class="nav-link" href="#research">Research</a>
+
+          <a class="nav-link nav-cta" href="#analysis">
+            Try MoodSense
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </nav>
+
+        <div class="university">
+          <div class="university-mark">
+            <i class="fa-solid fa-user-astronaut"></i>
+          </div>
+
+          <div class="university-info">
+            <strong>Zaid Hussain Dahar</strong>
+            <span>AI &amp; NLP Researcher · Project Creator</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- =========================
+           MAIN LAYOUT
+      ========================== -->
+
+      <div class="layout">
+        <!-- =========================
+             SIDEBAR
+        ========================== -->
+
+        <aside class="sidebar" id="sidebar">
+          <div class="sidebar-heading">WORKSPACE</div>
+
+          <nav class="sidebar-navigation">
+            <a class="side active" href="#analysis">
+              <i class="fa-solid fa-chart-pie"></i>
+              <span>Text Analysis</span>
+            </a>
+
+            <a class="side" href="#dataset">
+              <i class="fa-solid fa-layer-group"></i>
+              <span>Dataset Overview</span>
+            </a>
+
+            <a class="side" href="#languages">
+              <i class="fa-solid fa-language"></i>
+              <span>Supported Languages</span>
+            </a>
+
+            <a class="side" href="#emotions">
+              <i class="fa-solid fa-face-smile"></i>
+              <span>Emotion Classes</span>
+            </a>
+
+            <a class="side" href="#research">
+              <i class="fa-solid fa-microchip"></i>
+              <span>AI Technology</span>
+            </a>
+
+            <a class="side" href="#about">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>About Project</span>
+            </a>
+          </nav>
+
+          <div class="sidebar-divider"></div>
+
+          <div class="sidebar-heading">ABOUT MOODSENSE</div>
+
+          <div class="side-note">
+            <div class="side-note-icon">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+
+            <h3>Understanding Emotions Across Languages</h3>
+
+            <p>Explore emotional patterns in everyday text using multilingual AI.</p>
+
+            <div class="side-languages">
+              <span>English</span>
+              <span>Roman Urdu</span>
+              <span>Roman Sindhi</span>
+            </div>
+          </div>
+
+          <div class="sidebar-bottom">
+            <div class="system-status">
+              <span class="status-dot"></span>
+              <span>AI system interface</span>
+            </div>
+
+            <small>MoodSense Research Project</small>
+          </div>
+        </aside>
+
+        <!-- =========================
+             MAIN CONTENT
+        ========================== -->
+
+        <main class="main-content">
+          <!-- =========================
+               PAGE INTRODUCTION
+          ========================== -->
+
+          <section class="welcome-section">
+            <div class="welcome-content">
+              <!-- LIVE PERSONALIZED GREETING -->
+
+              <div class="welcome-label welcome-live-meta" aria-live="polite">
+                <span id="greetingText">Welcome to MoodSense</span>
+
+                <span aria-hidden="true">•</span>
+
+                <time id="currentDate">Loading date...</time>
+
+                <span aria-hidden="true">•</span>
+
+                <time id="liveClock">--:--:--</time>
+              </div>
+
+              <div class="welcome-label">
+                <span class="welcome-label-icon">
+                  <i class="fa-solid fa-sparkles"></i>
+                </span>
+
+                MULTILINGUAL AI POWERED PLATFORM
+              </div>
+
+              <h2>
+                Understand the emotions
+                <span>behind your words.</span>
+              </h2>
+
+              <p>
+                Discover the emotional meaning of text with AI. Analyze everyday sentences in
+                English, Roman Urdu, and Roman Sindhi using MoodSense.
+              </p>
+
+              <div class="welcome-features">
+                <span>
+                  <i class="fa-solid fa-circle-check"></i>
+                  Five emotion classes
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-circle-check"></i>
+                  Three supported languages
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-circle-check"></i>
+                  AI-powered analysis
+                </span>
+              </div>
+            </div>
+
+            <div class="welcome-visual">
+              <div class="visual-glow"></div>
+
+              <div class="visual-orbit orbit-one"></div>
+
+              <div class="visual-orbit orbit-two"></div>
+
+              <div class="visual-center">
+                <i class="fa-solid fa-brain"></i>
+              </div>
+
+              <div class="floating-emotion emotion-happy">😊</div>
+
+              <div class="floating-emotion emotion-sad">😔</div>
+
+              <div class="floating-emotion emotion-angry">😠</div>
+
+              <div class="floating-emotion emotion-neutral">😐</div>
+            </div>
+          </section>
+
+          <!-- =========================
+               ANALYSIS SECTION
+          ========================== -->
+
+          <section id="analysis" class="analysis-section">
+            <!-- INPUT CARD -->
+
+            <section class="card input-card">
+              <div class="card-heading">
+                <div class="heading-icon">
+                  <i class="fa-solid fa-pen-to-square"></i>
+                </div>
+
+                <div class="heading-content">
+                  <div class="eyebrow">EMOTION ANALYSIS</div>
+
+                  <h2>Analyze Your Text</h2>
+
+                  <p>
+                    Enter a sentence and let MoodSense identify its dominant emotional expression.
+                  </p>
+                </div>
+
+                <span class="badge">
+                  <span class="badge-dot"></span>
+                  XLM-RoBERTa
+                </span>
+              </div>
+
+              <!-- INPUT AREA -->
+
+              <div class="input-box">
+                <div class="field-row">
+                  <div class="field-label">
+                    <label for="textInput">
+                      <i class="fa-solid fa-align-left"></i>
+                      Your Text
+                    </label>
+
+                    <span class="field-required">Required</span>
+                  </div>
+
+                  <div class="lang">
+                    <label for="language">
+                      <i class="fa-solid fa-language"></i>
+                      Select Language
+                    </label>
+
+                    <select id="language" name="language" required>
+                      <option value="Auto" selected>Auto Detect</option>
+
+                      <option value="English">English</option>
+
+                      <option value="Roman Urdu">Roman Urdu</option>
+
+                      <option value="Roman Sindhi">Roman Sindhi</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="textarea-wrapper">
+                  <textarea
+                    id="textInput"
+                    maxlength="1000"
+                    spellcheck="false"
+                    placeholder="Start typing your sentence here...
+
+Example: I am feeling very happy today because something wonderful happened."
+                    aria-label="Enter text for emotion analysis"
+                    required
+                  ></textarea>
+
+                  <div class="textarea-decoration">
+                    <i class="fa-solid fa-feather-pointed"></i>
+                  </div>
+                </div>
+
+                <div class="meta">
+                  <span class="input-helper">
+                    <i class="fa-solid fa-circle-info"></i>
+                    Write naturally in your selected language.
+                  </span>
+
+                  <span id="charCount">0 / 1000</span>
+                </div>
+
+                <!-- ACTION BUTTONS -->
+
+                <div class="actions">
+                  <button id="analyzeBtn" class="primary" type="button">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    <span class="button-text"> Analyze Emotion </span>
+                  </button>
+
+                  <button id="clearBtn" class="secondary" type="button">
+                    <i class="fa-solid fa-rotate-left"></i>
+
+                    Clear Text
+                  </button>
+                </div>
+              </div>
+
+              <!-- EXAMPLE SENTENCES -->
+
+              <div class="examples">
+                <div class="examples-head">
+                  <div>
+                    <div class="examples-title">
+                      <i class="fa-solid fa-lightbulb"></i>
+                      Try Example Sentences
+                    </div>
+
+                    <p>Select an example to explore the analysis.</p>
+                  </div>
+
+                  <span class="examples-label"> QUICK START </span>
+                </div>
+
+                <div class="example-grid">
+                  <!-- ENGLISH -->
+
+                  <button
+                    class="example"
+                    type="button"
+                    data-language="English"
+                    data-text="I am so happy to see you again!"
+                  >
+                    <div class="example-top">
+                      <span class="example-language-icon">
+                        <i class="fa-solid fa-globe"></i>
+                      </span>
+
+                      <span class="example-language"> English </span>
+
+                      <i class="fa-solid fa-arrow-up-right-from-square example-arrow"></i>
+                    </div>
+
+                    <span class="example-text"> I am so happy to see you again! </span>
+                  </button>
+
+                  <!-- ROMAN URDU -->
+
+                  <button
+                    class="example"
+                    type="button"
+                    data-language="Roman Urdu"
+                    data-text="Mujhe is baat par bohat ghussa aa raha hai."
+                  >
+                    <div class="example-top">
+                      <span class="example-language-icon">
+                        <i class="fa-solid fa-language"></i>
+                      </span>
+
+                      <span class="example-language"> Roman Urdu </span>
+
+                      <i class="fa-solid fa-arrow-up-right-from-square example-arrow"></i>
+                    </div>
+
+                    <span class="example-text"> Mujhe is baat par bohat ghussa aa raha hai. </span>
+                  </button>
+
+                  <!-- ROMAN SINDHI -->
+
+                  <button
+                    class="example"
+                    type="button"
+                    data-language="Roman Sindhi"
+                    data-text="Munjhe tawhan saan mili khushi thi."
+                  >
+                    <div class="example-top">
+                      <span class="example-language-icon">
+                        <i class="fa-solid fa-comments"></i>
+                      </span>
+
+                      <span class="example-language"> Roman Sindhi </span>
+
+                      <i class="fa-solid fa-arrow-up-right-from-square example-arrow"></i>
+                    </div>
+
+                    <span class="example-text"> Mukhe tawhan saan mili khushi thi. </span>
+                  </button>
+                </div>
+              </div>
+            </section>
+
+            <!-- =========================
+                 RESULT CARD
+            ========================== -->
+
+            <section id="resultSection" class="card result-card hidden">
+              <div class="result-head">
+                <div class="result-heading">
+                  <div class="eyebrow">
+                    <i class="fa-solid fa-chart-simple"></i>
+                    ANALYSIS REPORT
+                  </div>
+
+                  <h2>Your Emotion Result</h2>
+
+                  <p>Here is the emotional prediction generated by MoodSense.</p>
+                </div>
+
+                <span class="done">
+                  <i class="fa-solid fa-circle-check"></i>
+                  Completed
+                </span>
+              </div>
+
+              <!-- DETECTED EMOTION -->
+
+              <div class="emotion-main">
+                <div class="orb" id="emotionOrb">
+                  <span id="emotionIcon">😊</span>
+                </div>
+
+                <div class="emotion-details">
+                  <small>DETECTED EMOTION</small>
+
+                  <h3 id="emotion">—</h3>
+
+                  <p id="emotionDescription">
+                    MoodSense has analyzed the emotional meaning of your text.
+                  </p>
+                </div>
+              </div>
+
+              <!-- METRICS -->
+
+              <div class="metrics">
+                <div class="metric">
+                  <div class="metric-icon confidence-icon">
+                    <i class="fa-solid fa-bullseye"></i>
+                  </div>
+
+                  <small>CONFIDENCE SCORE</small>
+
+                  <strong id="confidence">—</strong>
+
+                  <div class="track">
+                    <div id="confidenceFill"></div>
+                  </div>
+
+                  <span id="confidenceLabel">—</span>
+                </div>
+
+                <div class="metric">
+                  <div class="metric-icon language-icon">
+                    <i class="fa-solid fa-language"></i>
+                  </div>
+
+                  <small>DETECTED LANGUAGE</small>
+
+                  <strong id="resultLanguage" class="green">—</strong>
+
+                  <span> Language identified by MoodSense </span>
+                </div>
+
+                <div class="metric">
+                  <div class="metric-icon text-icon">
+                    <i class="fa-solid fa-file-lines"></i>
+                  </div>
+
+                  <small>TEXT LENGTH</small>
+
+                  <strong id="textLength">—</strong>
+
+                  <span>Characters / words</span>
+                </div>
+
+                <div class="metric">
+                  <div class="metric-icon model-icon">
+                    <i class="fa-solid fa-microchip"></i>
+                  </div>
+
+                  <small>AI MODEL</small>
+
+                  <strong class="blue">XLM-R</strong>
+
+                  <span>Five-class emotion classifier</span>
+                </div>
+              </div>
+
+              <!-- INSIGHT -->
+
+              <div class="insight">
+                <div class="insight-icon">
+                  <i class="fa-solid fa-sparkles"></i>
+                </div>
+
+                <div class="insight-content">
+                  <b>Emotion Insight</b>
+
+                  <p id="insightText">
+                    The model has identified the dominant emotional category expressed in your text.
+                  </p>
+                </div>
+              </div>
+
+              <!-- EMOTION CLASSES -->
+
+              <div id="emotions" class="classes">
+                <div class="classes-heading">
+                  <div class="eyebrow">EMOTION CATEGORIES</div>
+
+                  <b>Five-class classification space</b>
+
+                  <p>MoodSense currently recognizes five emotional categories.</p>
+                </div>
+
+                <div class="chips">
+                  <span class="emotion-chip angry-chip">
+                    <i class="fa-solid fa-face-angry"></i>
+                    Angry
+                  </span>
+
+                  <span class="emotion-chip fear-chip">
+                    <i class="fa-solid fa-face-surprise"></i>
+                    Fear
+                  </span>
+
+                  <span class="emotion-chip happy-chip">
+                    <i class="fa-solid fa-face-smile"></i>
+                    Happy
+                  </span>
+
+                  <span class="emotion-chip neutral-chip">
+                    <i class="fa-solid fa-face-meh"></i>
+                    Neutral
+                  </span>
+
+                  <span class="emotion-chip sad-chip">
+                    <i class="fa-solid fa-face-sad-tear"></i>
+                    Sad
+                  </span>
+                </div>
+              </div>
+
+              <div class="result-disclaimer">
+                <i class="fa-solid fa-circle-info"></i>
+
+                <span>
+                  This prediction represents the model's interpretation of the submitted text. It is
+                  intended for research and informational purposes, not clinical diagnosis.
+                </span>
+              </div>
+            </section>
+          </section>
+
+          <!-- =========================
+               DATASET OVERVIEW
+          ========================== -->
+
+          <section id="dataset" class="stats-section">
+            <div class="section-heading">
+              <div>
+                <div class="eyebrow">MODEL DEVELOPMENT</div>
+
+                <h2>MoodSense at a glance</h2>
+              </div>
+
+              <span class="section-caption"> V5-C model information </span>
+            </div>
+
+            <div class="stats">
+              <!-- DATASET SAMPLES -->
+
+              <div class="stat-card">
+                <div class="stat-icon dataset-icon">
+                  <i class="fa-solid fa-database"></i>
+                </div>
+
+                <div class="stat-content">
+                  <b>10,555</b>
+
+                  <span>V5-C Model Samples</span>
+
+                  <small> 8,443 training · 1,056 validation · 1,056 testing </small>
+                </div>
+              </div>
+
+              <!-- EMOTION CLASSES -->
+
+              <div class="stat-card">
+                <div class="stat-icon emotion-stat-icon">
+                  <i class="fa-solid fa-face-smile"></i>
+                </div>
+
+                <div class="stat-content">
+                  <b>5</b>
+
+                  <span>Emotion Classes</span>
+
+                  <small> Angry, Fear, Happy, Neutral, Sad </small>
+                </div>
+              </div>
+
+              <!-- LANGUAGES -->
+
+              <div id="languages" class="stat-card">
+                <div class="stat-icon language-stat-icon">
+                  <i class="fa-solid fa-earth-asia"></i>
+                </div>
+
+                <div class="stat-content">
+                  <b>3</b>
+
+                  <span>Supported Languages</span>
+
+                  <small> English, Roman Urdu, Roman Sindhi </small>
+                </div>
+              </div>
+
+              <!-- MODEL -->
+
+              <div id="research" class="stat-card">
+                <div class="stat-icon research-stat-icon">
+                  <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <div class="stat-content">
+                  <b>XLM-RoBERTa</b>
+
+                  <span>Multilingual Transformer</span>
+
+                  <small> Class-weighted training · V5-C </small>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+               HOW IT WORKS
+          ========================== -->
+
+          <section class="how-section">
+            <div class="section-heading">
+              <div>
+                <div class="eyebrow">THE PROCESS</div>
+
+                <h2>How MoodSense works</h2>
+              </div>
+            </div>
+
+            <div class="process-grid">
+              <div class="process-card">
+                <div class="process-number">01</div>
+
+                <div class="process-icon">
+                  <i class="fa-solid fa-keyboard"></i>
+                </div>
+
+                <h3>Enter Your Text</h3>
+
+                <p>Submit a sentence in English, Roman Urdu, or Roman Sindhi.</p>
+              </div>
+
+              <div class="process-card">
+                <div class="process-number">02</div>
+
+                <div class="process-icon">
+                  <i class="fa-solid fa-language"></i>
+                </div>
+
+                <h3>Language Detection</h3>
+
+                <p>
+                  The language detection system identifies English, Roman Urdu, or Roman Sindhi when
+                  Auto Detect is selected.
+                </p>
+              </div>
+
+              <div class="process-card">
+                <div class="process-number">03</div>
+
+                <div class="process-icon">
+                  <i class="fa-solid fa-filter"></i>
+                </div>
+
+                <h3>Text Preparation</h3>
+
+                <p>
+                  Roman Urdu text is normalized before being passed to the emotion classification
+                  model.
+                </p>
+              </div>
+
+              <div class="process-card">
+                <div class="process-number">04</div>
+
+                <div class="process-icon">
+                  <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <h3>AI Emotion Prediction</h3>
+
+                <p>The fine-tuned XLM-RoBERTa model predicts one of five emotional categories.</p>
+              </div>
+
+              <div class="process-card">
+                <div class="process-number">05</div>
+
+                <div class="process-icon">
+                  <i class="fa-solid fa-chart-column"></i>
+                </div>
+
+                <h3>View Results</h3>
+
+                <p>Review the predicted emotion, confidence score, and detected language.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+               ABOUT SECTION
+          ========================== -->
+
+          <section id="about" class="about">
+            <div class="about-content">
+              <div class="eyebrow">ABOUT THE PROJECT</div>
+
+              <h2>Making multilingual emotion analysis more accessible.</h2>
+
+              <p>
+                MoodSense is a Natural Language Processing and machine learning project designed to
+                analyze textual input and classify its dominant emotional expression.
+              </p>
+
+              <p>
+                Created and developed by Zaid Hussain Dahar, MoodSense combines language
+                identification, Roman Urdu text normalization, and a multilingual XLM-RoBERTa
+                emotion classifier.
+              </p>
+
+              <p>
+                The system uses a FastAPI backend to process text and generate emotion predictions
+                for English, Roman Urdu, and Roman Sindhi.
+              </p>
+
+              <div class="about-tags">
+                <span>
+                  <i class="fa-solid fa-code"></i>
+                  NLP
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-brain"></i>
+                  Deep Learning
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-globe"></i>
+                  Multilingual AI
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-flask"></i>
+                  AI Research
+                </span>
+              </div>
+            </div>
+
+            <div class="about-visual">
+              <div class="about-visual-card">
+                <div class="about-visual-top">
+                  <span class="about-visual-dot"></span>
+
+                  <span>MOODSENSE AI</span>
+                </div>
+
+                <div class="about-brain">
+                  <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <h3>Emotion Intelligence</h3>
+
+                <p>Understanding human expression through multilingual text.</p>
+
+                <div class="about-emotion-list">
+                  <span>😊 Happy</span>
+
+                  <span>😔 Sad</span>
+
+                  <span>😠 Angry</span>
+
+                  <span>😨 Fear</span>
+
+                  <span>😐 Neutral</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- =========================
+               RESEARCH NOTE
+          ========================== -->
+
+          <section class="research-note">
+            <div class="research-note-icon">
+              <i class="fa-solid fa-flask"></i>
+            </div>
+
+            <div>
+              <h3>Created &amp; Developed by Zaid Hussain Dahar</h3>
+
+              <p>
+                AI &amp; NLP Researcher · Full-Stack Developer. MoodSense is an independent academic
+                research project. Academic affiliation: Shaikh Ayaz University, Shikarpur, Sindh.
+                Predictions are intended for research and informational purposes only, not medical
+                or psychological diagnosis.
+              </p>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <!-- =========================
+           FOOTER
+      ========================== -->
+
+      <footer id="footer" class="footer">
+        <div class="footer-main">
+          <div class="footer-brand">
+            <div class="brand-mark">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+
+            <div>
+              <h3>Mood<span>Sense</span></h3>
+
+              <p>Created by Zaid Hussain Dahar · AI &amp; NLP Researcher</p>
+            </div>
+          </div>
+
+          <p class="footer-description">
+            Researching multilingual emotion classification through Natural Language Processing and
+            AI.
+          </p>
+
+          <div class="footer-university">
+            <i class="fa-solid fa-graduation-cap"></i>
+
+            <span> Shaikh Ayaz University, Shikarpur </span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span> © 2026 MoodSense · Created by Zaid Hussain Dahar </span>
+
+          <span> Powered by XLM-RoBERTa </span>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Existing JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>

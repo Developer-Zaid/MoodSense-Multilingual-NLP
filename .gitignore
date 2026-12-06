@@ -1,0 +1,16 @@
+﻿backend/venv/
+backend/env/
+**/__pycache__/
+*.pyc
+*.pt
+*.bin
+*.h5
+*.safetensors
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.env
+**/.env
+
+*.zip
+*.pth

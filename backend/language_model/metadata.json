@@ -1,0 +1,13 @@
+{
+    "model_name": "MoodSense Language Detector",
+    "version": "1.0",
+    "algorithm": "Character TF-IDF + Logistic Regression",
+    "languages": [
+        "English",
+        "Roman Sindhi",
+        "Roman Urdu"
+    ],
+    "dataset_size": 10004,
+    "test_accuracy": 0.998,
+    "feature_range": "Character n-grams (2-5)"
+}
